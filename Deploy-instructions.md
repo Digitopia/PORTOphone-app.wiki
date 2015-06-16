@@ -1,6 +1,8 @@
 # Google Play 
 
-0) Before starting, make sure that there's not uncommitted changes in the local repo. The tree should be clean.
+0) Before starting, make sure that there's not uncommitted changes in the local repo. The repo should be a "release candidate" for production.
+
+Also, delete `PORTOphone_android/bin/data/images/high-res/` if it exists, because otherwise the `apk` won't be under 50MB. 
 
 1) In Eclipse, bump the version numbers in `AndroidManifest.xml`.
 
