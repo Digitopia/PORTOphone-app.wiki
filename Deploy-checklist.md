@@ -1,0 +1,31 @@
+# Google Play 
+
+1) In Eclipse, bump the version numbers in `AndroidManifest.xml`.
+
+Make sure to edit both `android:versionCode` and `android:versionName` elements.
+
+2) Check if the `apk` is accepted by Google Play. 
+  1. In Eclipse, `File -> Export Application...`. 
+  2. Click `Export Android Application`.
+  3. Select `PORTOphone` project.
+  4. Use existing keystore `android_key` file sent via email in 18 Feb 2014. Also includes the password.
+  5. Use the only alias available.
+  6. Finish and generate the `apk`.
+  7. Go to [Google Play Developer Console](https://play.google.com/apps/publish/).
+  8. Select `PORTOphone` application.
+  9. In the left side menu click on `APK`.
+  10. Click the blue button `Upload new APK to Production`.
+  11. Upload the generated `apk` file from Eclipse.
+  
+3). **If everything is OK then create a commit that only includes the bumping of the versions.** And upload it to GH.
+
+4) Create a release in Github.
+  1. Here's the [link](https://github.com/Digitopia/PORTOphone-app/releases/new).
+  2. Include a change log!
+
+5). Finish in Google Play Developer Console. Use the same change log as in GH release.
+
+
+# App Store
+
+TODO
