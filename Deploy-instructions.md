@@ -1,5 +1,7 @@
 # Google Play 
 
+0) Before starting, make sure that there's not uncommitted changes in the local repo. The tree should be clean.
+
 1) In Eclipse, bump the version numbers in `AndroidManifest.xml`.
 
 Make sure to edit both `android:versionCode` and `android:versionName` elements.
