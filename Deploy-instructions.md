@@ -25,7 +25,8 @@ Make sure to edit both `android:versionCode` and `android:versionName` elements.
 
 4) Create a release in Github.
   1. Here's the [link](https://github.com/Digitopia/PORTOphone-app/releases/new).
-  2. Include a change log!
+  2. Include a change log! Check the commit messages in between releases and/or closed issues.
+  3. Upload `apk` with included tag name. 
 
 5). Finish in Google Play Developer Console. Use the same change log as in GH release.
 
