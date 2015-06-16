@@ -17,7 +17,7 @@ Make sure to edit both `android:versionCode` and `android:versionName` elements.
   10. Click the blue button `Upload new APK to Production`.
   11. Upload the generated `apk` file from Eclipse.
   
-3). **If everything is OK then create a commit that only includes the bumping of the versions.** And upload it to GH.
+3). If everything is OK then create a commit that **only includes the bumping of the versions** and upload it to GH.
 
 4) Create a release in Github.
   1. Here's the [link](https://github.com/Digitopia/PORTOphone-app/releases/new).
