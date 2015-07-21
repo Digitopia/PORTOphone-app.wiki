@@ -1,5 +1,3 @@
-# Building instructions
-
 1) Clone full OF repo into local filesystem, for e.g. into `~/Development`. This might take a while.
    
     mkdir -p ~/Development
