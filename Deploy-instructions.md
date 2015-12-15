@@ -4,10 +4,18 @@
 
 Also, delete `PORTOphone_android/bin/data/images/high-res/` if it exists, because otherwise the `apk` won't be under 50MB. 
 
-1) In Eclipse, bump the version numbers in `AndroidManifest.xml`.
+1) Bump the version numbers in `AndroidManifest.xml`.
 
 Make sure to edit both `android:versionCode` and `android:versionName` elements.
 
+### Android Studio
+
+2) Check if the `apk` is accepted by Google Play. 
+  1. `Build -> Generate Signed APK`.
+  2. Next
+  3. Use existing keystore `android_key` file sent via email in 18 Feb 2014. Also includes the password.
+
+### Eclipse
 2) Check if the `apk` is accepted by Google Play. 
   1. In Eclipse, `File -> Export Application...`. 
   2. Click `Export Android Application`.
