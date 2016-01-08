@@ -16,7 +16,10 @@ Make sure to edit both `android:versionCode` and `android:versionName` elements.
   3. Use existing keystore `android_key` file sent via email in 18 Feb 2014. Also includes the password.
   4. Make sure to uninstall the previous builds of the app in the phone. If still having issues do `adb uninstall <package_name>` and then `adb install generated-signed-apk` with the phone connected.
 
-### Eclipse (deprecated for us, use Android Studio instead)
+### Eclipse
+
+**(deprecated for us, use Android Studio instead)**
+
 2) Check if the `apk` is accepted by Google Play. 
   1. In Eclipse, `File -> Export Application...`. 
   2. Click `Export Android Application`.
