@@ -14,6 +14,10 @@ Make sure to edit both `android:versionCode` and `android:versionName` elements.
   3. Use existing keystore `android_key` file sent via email in 18 Feb 2014. Also includes the password.
   4. Make sure to uninstall the previous builds of the app in the phone. If still having issues do `adb uninstall <package_name>` and then `adb install generated-signed-apk` with the phone connected.
 
+# App Store
+
+Just do `Product -> Archive`. (not validated though).
+
 ### Eclipse
 
 **(deprecated for us, use Android Studio instead)**
@@ -39,8 +43,3 @@ Make sure to edit both `android:versionCode` and `android:versionName` elements.
   3. Upload `apk` with included tag name. Example is `PORTOphone_v1.2-android.apk` and not just `PORTOphone.apk`.
 
 5). Finish in Google Play Developer Console. Use the same change log as in GH release.
-
-
-# App Store
-
-Just do `Product -> Archive`. (not validated though).
