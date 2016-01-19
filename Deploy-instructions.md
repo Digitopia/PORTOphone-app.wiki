@@ -43,4 +43,4 @@ Make sure to edit both `android:versionCode` and `android:versionName` elements.
 
 # App Store
 
-TODO
+Just do `Product -> Archive`. (not validated though).
